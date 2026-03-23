@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Code - Foodie</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: 'poppins',sans-serif;
+            list-style: none;
+            text-decoration: none;
+        }
+
+        .hero{
+            min-height: 100vh;
+            background: url(food_back.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            margin: auto;
+            padding-top: 20px;
+        }
+
+        .logo{
+            font-size: 50px;
+            color: #21a112;
+            font-weight: bolder;
+            cursor: pointer;
+            transition: 0.5s ease;
+        }
+
+        .logo:hover{
+            transform: translateX(20px);
+        }
+
+        nav ul{
+            display: flex;
+            align-items: center;
+        }
+
+        nav ul li{
+            margin:0 20px;
+        }
+
+        nav ul li a{
+            color: #fff;
+            font-size: 15px;
+            text-transform: uppercase;
+            transition: 0.5s ease;
+        }
+
+        nav ul li a:hover{
+            color: #4b78a8;
+        }
+
+        nav button{
+            background: #40b872;
+            padding: 10px 25px;
+            border: none;
+            outline: none;
+            font-size: 13px;
+            font-weight: bold;
+            border-radius: 8rem;
+            transition: 0.5s ease;
+        }
+
+        nav button:hover{
+            color: #fff;
+            background: #164c80;
+            scale: .8;
+        }
+
+        .content{
+            position: absolute;
+            top: 35%;
+            left: 90px;
+        }
+        h2{
+            font-size: 50px;
+            text-transform: uppercase;
+            color: #fff;
+        }
+        p{
+            font-size: 15px;
+            margin-top: 10px;
+            color: #fff;
+        }
+
+        /* common button style */
+        .btn {
+            position: relative;
+            padding: 12px 30px;
+            border: 2px solid;
+            background: transparent;
+            cursor: pointer;
+            overflow: hidden;
+            font-size: 16px;
+            margin-top: 40px;
+            margin-left: 20px;
+            border-radius: 8rem;
+}
+
+/* text always on top */
+        .btn span {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* animation layer */
+        .btn::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            transition: 0.4s ease;
+            z-index: 1;
+        }
+
+        /* hover animation */
+        .btn:hover::before {
+            width: 100%;
+        }
+
+        /* ===================== */
+        /* Button 1 (Order Now) */
+        .btn-1 {
+            color: #eee;
+            font-weight: bold;
+            border-color: #21a112;
+        }
+
+        .btn-1::before {
+            background: #21a112;
+        }
+
+        .btn-1:hover {
+            color: #000;
+        }
+
+/* ===================== */
+/* Button 2 (Know More) */
+        .btn-2 {
+            color: #000;
+            border-color: #007bff;
+            font-weight: 600;
+        }
+
+        .btn-2::before {
+            width: 100%;
+            background: #007bff;
+        }
+
+        .btn-2:hover::before {
+            width: 0%;
+        }
+
+        .btn-2:hover {
+            color: #eee;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <nav>
+            <div class="logo">Foodie</div>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+
+            <button>Login</button>
+        </nav>
+
+        <div class="content">
+            <h2>A taster sensation like <br> no other</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt nisi velit similique<br> aut dolor minus voluptatibus,  tenetur excepturi doloribus, aperiam natus reiciendis <br> qui iusto soluta sunt voluptas, ut quidem error?</p>
+            <button class="btn btn-1"> <span>Order Now</span></button>
+            <button class="btn btn-2"><span>Know More</span></button>
+        </div>
+    </div>
+</body>
+</html>
